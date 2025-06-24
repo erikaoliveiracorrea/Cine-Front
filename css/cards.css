@@ -152,6 +152,7 @@
   color: red;
   border: 1px solid black;
 }
+
 .box-btn_span span {
   padding: 5px;
   margin-left: 30px;
@@ -190,7 +191,6 @@
   display: none;
 }
 /*---------SESSÃO AVALIAÇÃO---*/
-@import url("https://fonts.googleapis.com/css?family=Poppins:400,500,600,700&display=swap");
 
 .section-star {
   width: 100%;
